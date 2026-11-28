@@ -1,0 +1,14 @@
+{
+  "name": "domnul-discord-edition",
+  "version": "0.10.25",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/discord-bridge.js --bundle --platform=browser --format=iife --target=es2020 --outfile=site/discord-bridge.js"
+  },
+  "dependencies": {
+    "@discord/embedded-app-sdk": "latest"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
